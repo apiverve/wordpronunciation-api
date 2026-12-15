@@ -54,6 +54,13 @@ paths:
                 data:
                   word: hello
                   pronounciation: HH AH0 L OW1
+                  ipa: həˈloʊ
+                  pronunciations:
+                    - arpabet: HH AH0 L OW1
+                      ipa: həˈloʊ
+                    - arpabet: HH EH0 L OW1
+                      ipa: hɛˈloʊ
+                  derivedFrom: null
         '401':
           description: Your request was not authorized, or your API Key was invalid
         '404':
