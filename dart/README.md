@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_wordpronunciation: ^1.2.7
+  apiverve_wordpronunciation: ^1.2.8
 ```
 
 Then run:
@@ -53,7 +53,19 @@ void main() async {
   "error": null,
   "data": {
     "word": "hello",
-    "pronounciation": "HH AH0 L OW1"
+    "pronounciation": "HH AH0 L OW1",
+    "ipa": "həˈloʊ",
+    "pronunciations": [
+      {
+        "arpabet": "HH AH0 L OW1",
+        "ipa": "həˈloʊ"
+      },
+      {
+        "arpabet": "HH EH0 L OW1",
+        "ipa": "hɛˈloʊ"
+      }
+    ],
+    "derivedFrom": null
   }
 }
 ```

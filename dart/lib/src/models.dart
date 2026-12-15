@@ -58,15 +58,39 @@ class PremiumInfo {
 class WordpronunciationData {
   String? word;
   String? pronounciation;
+  String? ipa;
+  List<WordpronunciationDataPronunciationsItem>? pronunciations;
+  dynamic derivedFrom;
 
   WordpronunciationData({
     this.word,
     this.pronounciation,
+    this.ipa,
+    this.pronunciations,
+    this.derivedFrom,
   });
 
   factory WordpronunciationData.fromJson(Map<String, dynamic> json) => WordpronunciationData(
       word: json['word'],
       pronounciation: json['pronounciation'],
+      ipa: json['ipa'],
+      pronunciations: (json['pronunciations'] as List?)?.map((e) => WordpronunciationDataPronunciationsItem.fromJson(e)).toList(),
+      derivedFrom: json['derivedFrom'],
+    );
+}
+
+class WordpronunciationDataPronunciationsItem {
+  String? arpabet;
+  String? ipa;
+
+  WordpronunciationDataPronunciationsItem({
+    this.arpabet,
+    this.ipa,
+  });
+
+  factory WordpronunciationDataPronunciationsItem.fromJson(Map<String, dynamic> json) => WordpronunciationDataPronunciationsItem(
+      arpabet: json['arpabet'],
+      ipa: json['ipa'],
     );
 }
 
