@@ -4,6 +4,6 @@ require_relative "apiverve_wordpronunciation/client"
 
 module APIVerve
   module Wordpronunciation
-    VERSION = "1.2.7"
+    VERSION = "1.2.8"
   end
 end

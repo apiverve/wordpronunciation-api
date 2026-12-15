@@ -74,7 +74,19 @@ client = APIVerve::Wordpronunciation::Client.new(
   "error": null,
   "data": {
     "word": "hello",
-    "pronounciation": "HH AH0 L OW1"
+    "pronounciation": "HH AH0 L OW1",
+    "ipa": "həˈloʊ",
+    "pronunciations": [
+      {
+        "arpabet": "HH AH0 L OW1",
+        "ipa": "həˈloʊ"
+      },
+      {
+        "arpabet": "HH EH0 L OW1",
+        "ipa": "hɛˈloʊ"
+      }
+    ],
+    "derivedFrom": null
   }
 }
 ```
