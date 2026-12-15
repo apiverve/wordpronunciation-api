@@ -27,6 +27,14 @@ declare module '@apiverve/wordpronunciation' {
   interface WordPronunciationData {
       word:           null | string;
       pronounciation: null | string;
+      ipa:            null | string;
+      pronunciations: Pronunciation[];
+      derivedFrom:    null;
+  }
+  
+  interface Pronunciation {
+      arpabet: null | string;
+      ipa:     null | string;
   }
 
   export default class wordpronunciationWrapper {
