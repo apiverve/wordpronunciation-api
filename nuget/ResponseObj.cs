@@ -37,6 +37,24 @@ namespace APIVerve.API.WordPronunciation
 
         [JsonProperty("pronounciation")]
         public string Pronounciation { get; set; }
+
+        [JsonProperty("ipa")]
+        public string Ipa { get; set; }
+
+        [JsonProperty("pronunciations")]
+        public Pronunciation[] Pronunciations { get; set; }
+
+        [JsonProperty("derivedFrom")]
+        public object DerivedFrom { get; set; }
+    }
+
+    public partial class Pronunciation
+    {
+        [JsonProperty("arpabet")]
+        public string Arpabet { get; set; }
+
+        [JsonProperty("ipa")]
+        public string Ipa { get; set; }
     }
 
     public partial class Premium
